@@ -206,9 +206,12 @@ footer a {
 ------------------------------------*/
 /* Background image with an RGB + alpha transparency gradient layered on top */
 .skills {
-    background: linear-gradient(rgba(229, 36, 63, 0.85), rgba(42, 45, 67, 0.75)), url("../images/skills-bg.jpg") no-repeat;
-    background-size: cover; /* must come after the shorthand, or the shorthand resets it */
+    background-color: #E5243F; /* shows if the image does not load */
+    background-image: linear-gradient(rgba(229, 36, 63, 0.85), rgba(42, 45, 67, 0.75)), url("../images/skills-bg.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     background-position: center;
+    background-size: cover;
     color: #FFFFFF;
     padding: 40px;
 }
